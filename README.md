@@ -3,10 +3,11 @@
                  (੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)
 ⠀⠀⠀⠀⠀⠀⠀
 # ⑅ ۫ ⠀Call me Sweet⠀˳🐾🦴 :
-### ♡ 𓐇  ݁  they / them   ݂16+  __
+### ♡ 𓐇  ݁  they / them  ( 16+ )  ݂  __
       - free int! 
       - DNIUF! (sometimes C+H) 📌
      𐂯  - Multi Fandom   。   ♡ 
+    
 ![GIF](./9a91be09687c588bf650d08048854bc6.gif)
 
 ⠀⠀︵ֺ︵  ㅤ ㅤ𝜚      ۪ ⠀⠀ ⪩⪨

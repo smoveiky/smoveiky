@@ -3,7 +3,7 @@
                  (੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)
 ⠀⠀⠀⠀⠀⠀⠀
 # ⑅ ۫ ⠀Call me Sweet⠀˳🐾🦴 :
-### ♡ 𓐇  ݁  they / them  ( 16+ )  ݂  __
+### ♡ 𓐇  ݁  they / them   ݂  __
       - free int! 
       - DNIUF! (sometimes C+H) 📌
      𐂯  - Multi Fandom   。   ♡ 

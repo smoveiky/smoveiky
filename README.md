@@ -2,7 +2,7 @@
 
 <img width="735" height="438" alt="5674612cd9843c372955605d283d9966" src="https://github.com/user-attachments/assets/4b933ad6-35a7-463f-a792-7499806f020e" />
 
- ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---
+          ₊˚ ∞ ‿︵‿ ᧔ෆ᧓ ‿︵‿ ∞ ₊˚
  
 # ⑅ ۫ ⠀Call me Sweet⠀˳ :
 ### ♡ 𓐇  ݁  they / them   
@@ -23,7 +23,8 @@
   <img src="a90b0fbbb4464759905e526ca3325548.gif" width="400" alt="GIF">
 </p>
 
- ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---
+          ₊˚ ∞ ‿︵‿ ᧔ෆ᧓ ‿︵‿ ∞ ₊˚
+          
 # DISLIKE :
 - Don't cross the line
 - Annoy (Unless it's my fr)

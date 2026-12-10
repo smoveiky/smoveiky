@@ -1,4 +1,6 @@
-<img width="735" height="420" alt="130470a3b1b4daed224a9497a3d24c48" src="https://github.com/user-attachments/assets/cb16d5c0-de56-4c64-9442-cef031fef974" />
+<img width="736" height="185" alt="e11198bd3db60a8a08a6be63c0cb253f" src="https://github.com/user-attachments/assets/79da84e8-4157-4c03-ab29-643127cec3e2" />
+
+<img width="735" height="438" alt="5674612cd9843c372955605d283d9966" src="https://github.com/user-attachments/assets/4b933ad6-35a7-463f-a792-7499806f020e" />
 
  ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---
  

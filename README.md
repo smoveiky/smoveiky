@@ -17,3 +17,8 @@
 ︵  .I'm quite boring .  ︵  
     
       ➜ Mood swings (I apologize if I made you feel uncomfortable .)
+      - U can find me on Pony Town: VN server + Safe server.
+      
+<img width="734" height="391" alt="05ced0314c3e77d6957a2826c57c0e90" src="https://github.com/user-attachments/assets/6359b84b-615c-4d88-b245-bc8ecdb38157" />
+
+ ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---

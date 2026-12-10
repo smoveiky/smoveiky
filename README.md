@@ -7,3 +7,9 @@
       - free int 
       - DNIUF! (sometimes C+H) 📌
      𐂯  - Multi Fandom   。   ♡ 
+
+<img width="736" height="356" alt="IMG_20261210_110129" src="https://github.com/user-attachments/assets/1488c2ff-fd9e-409e-95a7-ea5482d471cb" />
+
+︵  .I'm quite boring .  ︵  
+    
+      ➜ Mood swings (I apologize if I made you feel uncomfortable .)

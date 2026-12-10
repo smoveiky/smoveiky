@@ -4,7 +4,7 @@
 
  ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---
  
-# ⑅ ۫ ⠀Call me Sweet⠀˳🦴 :
+# ⑅ ۫ ⠀Call me Sweet⠀˳ :
 ### ♡ 𓐇  ݁  they / them   
       - free int 
       - DNIUF! (sometimes C+H) 📌

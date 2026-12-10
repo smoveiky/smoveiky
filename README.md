@@ -19,6 +19,15 @@
       ➜ Mood swings (I apologize if I made you feel uncomfortable .)
       - U can find me on Pony Town: VN server + Safe server.
       
-<img width="734" height="391" alt="05ced0314c3e77d6957a2826c57c0e90" src="https://github.com/user-attachments/assets/6359b84b-615c-4d88-b245-bc8ecdb38157" />
+<p align="center">
+  <img src="a90b0fbbb4464759905e526ca3325548.gif" width="400" alt="GIF">
+</p>
 
  ---(੭୧‿⏔⏔⏔ ⑅ ꒰ 𓏵 ꒱⑅ ⏔⏔⏔‿ϑ𐑞)---
+# DISLIKE :
+- Don't cross the line
+- Annoy (Unless it's my fr)
+
+<img width="600" height="338" alt="5293c7da33accb6ed33f12aa5b33cad0" src="https://github.com/user-attachments/assets/12f53378-14a7-4f23-87cf-04f23523bacf" />
+
+<img width="735" height="328" alt="4bd560a07286be4cc65157595d5836cd" src="https://github.com/user-attachments/assets/f43c3a03-5159-4a7d-b06b-c773e5fb5ce6" />

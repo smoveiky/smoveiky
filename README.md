@@ -1,5 +1,11 @@
 <img width="735" height="328" alt="2fe5715ce655b96e5cd19231a28de8a4" src="https://github.com/user-attachments/assets/a2d273b5-8784-4929-ba64-1a80f0e0fba1" />
 
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://herokuapp.com" alt="Typing SVG" />
+  </a>
+</p>
+
 <img width="735" height="438" alt="5674612cd9843c372955605d283d9966" src="https://github.com/user-attachments/assets/4b933ad6-35a7-463f-a792-7499806f020e" />
 
           ₊˚ ∞ ‿︵‿ ᧔ෆ᧓ ‿︵‿ ∞ ₊˚

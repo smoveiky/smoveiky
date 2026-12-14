@@ -1,3 +1,4 @@
+<img width="720" height="213" alt="Screenshot_2026-12-14-17-29-18-35" src="https://github.com/user-attachments/assets/1b6d52e8-08c8-473c-a95b-942a7c1a5104" />
 
 # PARTY TIME!! ♡ .
 
@@ -18,9 +19,7 @@
       ➜ Mood swings (I apologize if I made you feel uncomfortable .)
       - U can find me on Pony Town: VN server + Safe server.
       
-<p align="center">
-  <img src="a90b0fbbb4464759905e526ca3325548.gif" width="400" alt="GIF">
-</p>
+<img width="720" height="554" alt="Screenshot_2026-12-14-18-10-29-01" src="https://github.com/user-attachments/assets/cb903b8e-9192-4eeb-8297-173e31b725d2" />
 
           ₊˚ ∞ ‿︵‿ ᧔ෆ᧓ ‿︵‿ ∞ ₊˚
           
@@ -28,6 +27,4 @@
 - Don't cross the line
 - Annoy (Unless it's my fr)
 
-<img width="600" height="338" alt="5293c7da33accb6ed33f12aa5b33cad0" src="https://github.com/user-attachments/assets/12f53378-14a7-4f23-87cf-04f23523bacf" />
-
-<img width="735" height="328" alt="4bd560a07286be4cc65157595d5836cd" src="https://github.com/user-attachments/assets/f43c3a03-5159-4a7d-b06b-c773e5fb5ce6" />
+ <img width="720" height="213" alt="Screenshot_2026-12-14-17-29-18-35" src="https://github.com/user-attachments/assets/1b6d52e8-08c8-473c-a95b-942a7c1a5104" />

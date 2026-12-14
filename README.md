@@ -1,10 +1,8 @@
-<img width="735" height="328" alt="2fe5715ce655b96e5cd19231a28de8a4" src="https://github.com/user-attachments/assets/a2d273b5-8784-4929-ba64-1a80f0e0fba1" />
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=ECE5F7&width=435&lines=Welcome++%28%CB%B5+%E2%80%A2%CC%80+%E1%B4%97+-+%CB%B5+%29+%E2%9C%A7)](https://git.io/typing-svg)
+# PARTY TIME!! ♡ .
 
-
-<img width="735" height="438" alt="5674612cd9843c372955605d283d9966" src="https://github.com/user-attachments/assets/4b933ad6-35a7-463f-a792-7499806f020e" />
-
+<img width="720" height="642" alt="Screenshot_2026-12-14-17-26-38-96" src="https://github.com/user-attachments/assets/765ce5d8-524b-40e8-9c40-fd5c2fb65ecf" />
+     
           ₊˚ ∞ ‿︵‿ ᧔ෆ᧓ ‿︵‿ ∞ ₊˚
  
 # ⑅ ۫ ⠀Call me Sweet⠀˳ :
@@ -13,9 +11,7 @@
       - DNIUF! (sometimes C+H) 📌
      𐂯  - Multi Fandom   。   ♡ 
 
-<p align="center">
-  <img src="5baad4fab52fd534fe1d4a564835fc75.gif" width="400" alt="GIF">
-</p>
+<img width="720" height="275" alt="Screenshot_2026-12-14-17-51-18-00" src="https://github.com/user-attachments/assets/7544ca0d-0fe3-46a3-b745-2e8c93f65af0" />
 
 ︵  .I'm quite boring .  ︵  
     
